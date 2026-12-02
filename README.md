@@ -2,11 +2,12 @@
 
 # Joyboy ⚡
 
-**Software Engineer by Logic. Creator by Curiosity.**
+**Software Engineering · AI Tooling · Game Systems**
 
-I like the moment a messy idea starts to make sense. Sometimes that’s an AI tool that cuts out a few manual steps. Sometimes it’s a game mechanic you understand the first time you play.
+I build AI tools for repetitive work and prototype game systems. I start by making the rules explicit, build the smallest version that can test the idea, and look for the cases most likely to break it.
 
-### On the workbench
+### From the workbench
 
-- **AI tools:** Simplifying repetitive workflows.
-- **Game systems:** Exploring mechanics, state, and player feedback.
+- **Software engineering:** I work across programming languages and choose a stack based on what the project needs: fast iteration, straightforward testing, or long-term maintenance.
+- **AI tooling:** I turn manual routines into workflows with clear inputs, outputs, and checks for when a model gets it wrong.
+- **Game systems:** I model mechanics and state transitions, then test how the rules hold up when players try strategies I didn’t expect.
