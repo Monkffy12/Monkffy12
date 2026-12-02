@@ -1,13 +1,11 @@
-![Luffy leaping from a paper boat across a quiet sea](./joyboy-banner.png)
+![Luffy pushing off from the bow of a folded paper boat](./joyboy-banner.png)
 
 # Joyboy ⚡
 
-**Software Engineering · AI Tooling · Game Systems**
+I'm a software engineer who builds AI tools and prototypes game systems. My favorite part of both is the first small test that proves one of my assumptions wrong.
 
-I build AI tools for repetitive work and prototype game systems. I start by making the rules explicit, build the smallest version that can test the idea, and look for the cases most likely to break it.
+**AI tools.** When I catch myself repeating a task, I look for the step worth automating. If a model gets one field wrong, I want to be able to fix that field and carry on with the job.
 
-### From the workbench
+**Game systems.** Suppose losing the first round reveals your opponent’s formation. Have I just made losing the smartest opening move? That’s the kind of question I build a prototype to answer.
 
-- **Software engineering:** I work across programming languages and choose a stack based on what the project needs: fast iteration, straightforward testing, or long-term maintenance.
-- **AI tooling:** I turn manual routines into workflows with clear inputs, outputs, and checks for when a model gets it wrong.
-- **Game systems:** I model mechanics and state transitions, then test how the rules hold up when players try strategies I didn’t expect.
+I work across languages. What usually settles the choice for me is how easily I can trace a bad result, change one rule, and test it again.
